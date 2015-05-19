@@ -37,7 +37,7 @@ CriteriaBuilder can be configured to return data in several formats:
 *   Ext.data.Store
 *   Filter existing store based on criteria
 
-See [Return Types](#return) for more information.
+See Return Types for more information.
 
 ## Using in Your Application
 
