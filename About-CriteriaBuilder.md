@@ -2,7 +2,7 @@ CriteriaBuilder allows you to build complex, dynamic queries, via SQL-like synta
 
 ## SQL-Like Syntax
 
-In this approach, you can create a SQL-like string create a custom query for your data. Using concepts like joins and column aliases, as well as criteria and limits, you can craft a custom string like you would in SQL to craft unique filters and transformations for your data:
+In this approach, you can create a SQL-like string to produce a custom query for your data. Using concepts like joins and column aliases, as well as criteria and limits, you can craft a custom string like you would in SQL to apply unique filters and transformations for your data:
 
 <pre>var cb = new CriteriaBuilder.Builder({
     store: mystore
